@@ -1,0 +1,5 @@
+name,salary,state,gender
+max,50000,goa,male
+rohit,35000,goa,male
+ayushi,24000,kerla,female
+reems,78000,punjab,female

@@ -1,0 +1,5 @@
+name,location,gender,salary
+sam,goa,male,45000
+raj,kerela,male,400000
+neha,delhi,female,50000
+siya,kanpur,female,80000

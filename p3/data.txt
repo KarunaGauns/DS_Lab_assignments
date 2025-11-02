@@ -1,0 +1,4 @@
+name,contact
+max,panji
+rohit,margao
+ayush,vasco

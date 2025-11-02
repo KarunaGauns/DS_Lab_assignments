@@ -1,0 +1,4 @@
+name,salary
+max,50000
+rohit,43000
+raj,25000
